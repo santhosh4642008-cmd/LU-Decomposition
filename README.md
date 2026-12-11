@@ -8,10 +8,11 @@ To write a program to find the LU Decomposition of a matrix.
 2. Anaconda – Python 3.7 Installation / Moodle-Code Runner
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1. Import the numpy module to use the built-in functions for calculation
+2.Prepare the lists from each linear equations and assign in np.array()
+3.Using the np.linalg.solve(), we can find the solutions.
+4.End the program. 
+ 
 
 ## Program:
 (i) To find the L and U matrix
@@ -56,8 +57,47 @@ print(x)
 ```
 
 ## Output:
-https://ibb.co/6JDmnDzy
-https://ibb.co/0V27MbFJ
+Input	Expected	Got	
+[[3, 2, 7], [2, 3, 1], [3, 4, 1]]
+[[1.         0.         0.        ]
+ [1.         1.         0.        ]
+ [0.66666667 0.83333333 1.        ]]
+[[ 3.          2.          7.        ]
+ [ 0.          2.         -6.        ]
+ [ 0.          0.          1.33333333]]
+[[1.         0.         0.        ]
+ [1.         1.         0.        ]
+ [0.66666667 0.83333333 1.        ]]
+[[ 3.          2.          7.        ]
+ [ 0.          2.         -6.        ]
+ [ 0.          0.          1.33333333]]
+[[5, 1, 8], [4, 5, 7], [8, 9, 1]]
+[[ 1.          0.          0.        ]
+ [ 0.625       1.          0.        ]
+ [ 0.5        -0.10810811  1.        ]]
+[[ 8.         9.         1.       ]
+ [ 0.        -4.625      7.375    ]
+ [ 0.         0.         7.2972973]]
+[[ 1.          0.          0.        ]
+ [ 0.625       1.          0.        ]
+ [ 0.5        -0.10810811  1.        ]]
+[[ 8.         9.         1.       ]
+ [ 0.        -4.625      7.375    ]
+ [ 0.         0.         7.2972973]]
+Passed all tests!  
+
+	Input	Expected	Got	
+[[3, 2, 7], [2, 3, 1], [3, 4, 1]]
+[4, 5, 7]
+[ 0.875  1.125 -0.125]
+[ 0.875  1.125 -0.125]
+
+
+
+
+
+
+
 
 
 
