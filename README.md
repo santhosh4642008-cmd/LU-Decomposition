@@ -20,8 +20,8 @@ To write a program to find the LU Decomposition of a matrix.
 Program to find the L and U matrix.
 Developed by: santhosh.p
 RegisterNumber: 26012358
-*/
-/*
+
+
 
 import os
 os.environ["OPENBLAS_NUM_THREADS"]="1"
@@ -31,19 +31,34 @@ A=np.array(eval(input()))
 P,L,U=lu(A)
 print(L)
 print(U)
-
+*/
 ```
 (ii) To find the LU Decomposition of a matrix
 ```
 /*
 Program to find the LU Decomposition of a matrix.
-Developed by: 
-RegisterNumber: 
+Developed by: santhosh.p
+RegisterNumber: 26012358
+
+
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+from scipy.linalg import lu_factor,lu_solve 
+a=np.array(eval(input()))
+b=np.array(eval(input()))
+lu,pivot=lu_factor(a)
+x=lu_solve((lu,pivot),b)
+print(x)
+
 */
+
 ```
 
 ## Output:
-![lu decomposition]()
+https://ibb.co/6JDmnDzy
+https://ibb.co/0V27MbFJ
+
 
 
 ## Result:
